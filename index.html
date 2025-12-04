@@ -1,0 +1,1629 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korean Skin - Care in Peru | Skincare Coreano Original</title>
+
+    <!-- Tipografías modernas -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Íconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #b44cb8;
+            --primary-dark: #9333ea;
+            --secondary-color: #e6b3c2;
+            --accent-color: #f472b6;
+            --light-color: #faf5ff;
+            --dark-color: #333333;
+            --gray-color: #666666;
+            --light-gray: #f3f4f6;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.12);
+            --border-radius: 12px;
+            --border-radius-lg: 20px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--white);
+            color: var(--dark-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--dark-color);
+            display: inline-block;
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: var(--gray-color);
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        /* BARRA SUPERIOR */
+        .topbar {
+            width: 100%;
+            background: var(--secondary-color);
+            color: var(--white);
+            padding: 10px 0;
+            font-size: 0.85rem;
+            text-align: center;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        /* HEADER Y NAVEGACIÓN - AUMENTADA PARA EL LOGO */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: var(--white);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 40px;
+            position: relative;
+            min-height: 140px;
+        }
+
+        /* MENU IZQUIERDO */
+        .nav-left {
+            flex: 1;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .menu {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 1px;
+            position: relative;
+            padding: 5px 0;
+            text-transform: uppercase;
+        }
+
+        .navbar a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-color);
+            bottom: 0;
+            left: 0;
+            transition: var(--transition);
+        }
+
+        .navbar a:hover::after {
+            width: 100%;
+        }
+
+        /* LOGO CENTRADO */
+        .nav-center {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .navbar .logo {
+            height: 200px; /* Aumentado para que el logo quede bien */
+            width: auto;
+            transition: 0.3s ease;
+            max-width: 400px;
+        }
+
+        .navbar .logo:hover {
+            transform: scale(1.03);
+        }
+
+        /* ICONOS DERECHA */
+        .nav-right {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+            align-items: center;
+        }
+
+        .icon-btn {
+            position: relative;
+            color: var(--dark-color);
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .icon-btn:hover {
+            background-color: var(--light-gray);
+            color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        .social-icon {
+            color: var(--dark-color);
+            font-size: 1.2rem;
+        }
+
+        .social-icon:hover {
+            color: var(--primary-color);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background-color: var(--accent-color);
+            color: var(--white);
+            font-size: 0.7rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        /* BANNER */
+        .banner {
+            width: 100%;
+            height: 600px;
+            background: url('img/banner.jpg') no-repeat center/cover;
+            position: relative;
+        }
+
+        .banner-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .banner-content {
+            text-align: center;
+            color: var(--white);
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .banner-title {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .banner-text {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        /* SECCIÓN PRODUCTOS */
+        .section {
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .section-subtitle {
+            color: var(--gray-color);
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            margin-top: 40px;
+        }
+
+        .product {
+            padding: 25px;
+            border-radius: var(--border-radius);
+            background: var(--white);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: left;
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .product:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .product-img-container {
+            height: 260px;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .product img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .product:hover img {
+            transform: scale(1.05);
+        }
+
+        .product h3 {
+            margin: 12px 0;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--dark-color);
+            line-height: 1.4;
+        }
+
+        .product p {
+            font-size: 0.95rem;
+            color: var(--gray-color);
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .product-price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin: 15px 0;
+        }
+
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        /* MODAL DE VISTA DE PRODUCTO */
+        .product-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background-color: var(--white);
+            max-width: 1200px;
+            margin: 50px auto;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            animation: modalFadeIn 0.5s ease;
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 2.5rem;
+            color: var(--white);
+            cursor: pointer;
+            z-index: 2001;
+            transition: var(--transition);
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .close-modal:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: rotate(90deg);
+        }
+
+        .product-detail {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .product-detail-image {
+            flex: 1;
+            min-width: 300px;
+            padding: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--light-color);
+        }
+
+        .product-detail-image img {
+            max-height: 500px;
+            width: auto;
+            border-radius: var(--border-radius);
+            object-fit: contain;
+        }
+
+        .product-detail-info {
+            flex: 1;
+            min-width: 300px;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .product-detail-badge {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .product-detail-title {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--dark-color);
+        }
+
+        .product-detail-price {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+        }
+
+        .product-detail-price del {
+            font-size: 1.5rem;
+            color: var(--gray-color);
+            margin-right: 10px;
+        }
+
+        .product-detail-description {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--gray-color);
+            margin-bottom: 30px;
+        }
+
+        .product-detail-features {
+            margin-bottom: 30px;
+        }
+
+        .product-detail-features h4 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--dark-color);
+        }
+
+        .product-detail-features ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .product-detail-features li {
+            margin-bottom: 10px;
+            color: var(--gray-color);
+        }
+
+        .product-detail-actions {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            border: 2px solid var(--light-gray);
+            border-radius: 50px;
+            padding: 5px;
+        }
+
+        .quantity-btn {
+            width: 40px;
+            height: 40px;
+            background-color: transparent;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: var(--gray-color);
+            transition: var(--transition);
+            border-radius: 50%;
+        }
+
+        .quantity-btn:hover {
+            background-color: var(--light-gray);
+        }
+
+        .quantity-input {
+            width: 50px;
+            text-align: center;
+            border: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--dark-color);
+            background-color: transparent;
+        }
+
+        .quantity-input:focus {
+            outline: none;
+        }
+
+        /* SECCIÓN PROMOCIONAL */
+        .promo-section {
+            padding: 80px 40px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+            text-align: center;
+        }
+
+        .promo-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .promo-title {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+        }
+
+        .promo-text {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        /* SECCIÓN CARACTERÍSTICAS */
+        .features {
+            padding: 80px 40px;
+            background-color: var(--light-gray);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .feature-card {
+            background-color: var(--white);
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--secondary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.8rem;
+            color: var(--primary-color);
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--dark-color);
+        }
+
+        .feature-text {
+            color: var(--gray-color);
+            font-size: 0.95rem;
+        }
+
+        /* NEWSLETTER */
+        .newsletter {
+            padding: 80px 40px;
+            background-color: var(--white);
+        }
+
+        .newsletter-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            background-color: var(--light-color);
+            padding: 60px 40px;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow);
+        }
+
+        .newsletter-title {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: var(--dark-color);
+        }
+
+        .newsletter-text {
+            color: var(--gray-color);
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .newsletter-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+            gap: 10px;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 15px 20px;
+            border: 2px solid var(--light-gray);
+            border-radius: 50px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--primary-color);
+            padding: 60px 40px 30px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+            text-align: left;
+        }
+
+        .footer-col h3 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background-color: var(--white);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .footer-contact li {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .footer-contact i {
+            margin-right: 10px;
+            color: var(--white);
+            margin-top: 3px;
+        }
+
+        .social {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .social a:hover {
+            background-color: var(--white);
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+        }
+
+        /* CATEGORÍAS */
+        .category-highlight {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-left: 5px;
+        }
+
+        /* WHATSAPP FLOTANTE - CON TU NÚMERO CORRECTO */
+        .whatsapp-float {
+            position: fixed;
+            width: 70px;
+            height: 70px;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            background-color: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .whatsapp-float i {
+            color: white;
+            font-size: 2rem;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1200px) {
+            .navbar {
+                padding: 20px 30px;
+            }
+            
+            .navbar .logo {
+                height: 180px;
+            }
+            
+            .menu {
+                gap: 25px;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .navbar {
+                padding: 15px 20px;
+                flex-wrap: wrap;
+                min-height: auto;
+            }
+            
+            .nav-left {
+                order: 1;
+                flex: 0 0 100%;
+                justify-content: center;
+                margin-bottom: 15px;
+            }
+            
+            .nav-center {
+                position: static;
+                order: 2;
+                transform: none;
+                flex: 0 0 100%;
+                margin-bottom: 15px;
+            }
+            
+            .nav-right {
+                order: 3;
+                flex: 0 0 100%;
+                justify-content: center;
+            }
+            
+            .navbar .logo {
+                height: 160px;
+            }
+            
+            .menu {
+                justify-content: center;
+                gap: 20px;
+            }
+            
+            .nav-icons {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .banner-title {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .title {
+                font-size: 2rem;
+            }
+            
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .product-img-container {
+                height: 220px;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .product-detail-title {
+                font-size: 2rem;
+            }
+            
+            .product-detail-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .navbar .logo {
+                height: 140px;
+            }
+            
+            .menu {
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+            
+            .navbar a {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .menu {
+                flex-direction: column;
+                gap: 10px;
+                align-items: center;
+            }
+            
+            .navbar {
+                padding: 10px 15px;
+            }
+            
+            .navbar .logo {
+                height: 120px;
+            }
+            
+            .banner {
+                height: 400px;
+            }
+            
+            .banner-title {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 60px 20px;
+            }
+            
+            .promo-section {
+                padding: 60px 20px;
+            }
+            
+            .promo-title {
+                font-size: 2rem;
+            }
+            
+            .nav-icons {
+                gap: 15px;
+            }
+            
+            .icon-btn {
+                width: 40px;
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- TOPBAR -->
+    <div class="topbar">
+        ENVÍOS A TODO PERÚ • SKINCARE 100% ORIGINAL • PAGO SEGURO
+    </div>  
+
+    <!-- HEADER Y NAVEGACIÓN -->
+    <header>
+        <nav class="navbar">
+            <!-- MENÚ IZQUIERDO -->
+            <div class="nav-left">
+                <div class="menu">
+                    <a href="#inicio">INICIO</a>
+                    <a href="#productos">TIENDA</a>
+                    <a href="#categorias">CATEGORÍAS</a>
+                    <a href="nosotros.html">NOSOTROS</a>
+                    <a href="contacto.html">CONTACTO</a>
+                </div>
+            </div>
+
+            <!-- LOGO CENTRADO -->
+            <div class="nav-center">
+                <img src="img/logo.png" alt="Korean Skin" class="logo">
+            </div>
+
+            <!-- ICONOS DERECHA -->
+            <div class="nav-right">
+                <div class="nav-icons">
+                    <!-- TIKTOK -->
+                    <a href="https://www.tiktok.com/@koreanskin.pe" target="_blank" class="icon-btn social-icon" title="Síguenos en TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    
+                    <!-- INSTAGRAM -->
+                    <a href="https://www.instagram.com/koreanskin.pe" target="_blank" class="icon-btn social-icon" title="Síguenos en Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    
+                    <!-- USUARIO -->
+                    <a href="#" class="icon-btn" title="Mi cuenta">
+                        <i class="fas fa-user"></i>
+                    </a>
+                    
+                    <!-- CARRITO -->
+                    <a href="#" class="icon-btn" title="Carrito de compras">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BANNER -->
+    <div class="banner" id="inicio">
+        <div class="banner-overlay">
+            <div class="banner-content">
+                <h1 class="banner-title">Skincare Coreano en Perú</h1>
+                <p class="banner-text">Descubre la magia de la cosmética coreana con productos 100% originales importados directamente desde Seúl</p>
+                <a href="#productos" class="btn btn-primary">Explorar Colección</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRODUCTOS -->
+    <section class="section" id="productos">
+        <h2 class="title">Productos SKIN1004 – Línea Poremizing</h2>
+        <p class="section-subtitle">Formulados con Centella Asiática de Madagascar para una piel más suave, fresca y con poros reducidos</p>
+
+        <div class="grid">
+            <!-- PRODUCTO 1 - LIMPIADOR -->
+            <div class="product" data-product="1" id="limpiador">
+                <div class="product-badge">Más Vendido</div>
+                <div class="product-img-container">
+                    <img src="img/producto1.jpg" alt="SKIN1004 – Madagascar Centella Poremizing Deep Cleansing Foam">
+                </div>
+                <h3>SKIN1004 – Madagascar Centella Poremizing Deep Cleansing Foam</h3>
+                <p><span class="category-highlight">LIMPIADOR</span></p>
+                <p><b>Descripción:</b> Limpiador en espuma que limpia profundamente los poros, controla la grasa y deja la piel suave.</p>
+                <p><b>Uso:</b> Aplicar mañana y noche sobre rostro húmedo. Ideal para piel mixta o grasa.</p>
+                <div class="product-price">S/ 89.90</div>
+                <div class="product-actions">
+                    <a href="#" class="btn btn-primary">Añadir al Carrito</a>
+                    <a href="#" class="icon-btn">
+                        <i class="far fa-heart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 2 - TÓNICO -->
+            <div class="product" data-product="2" id="tonico">
+                <div class="product-badge">Nuevo</div>
+                <div class="product-img-container">
+                    <img src="img/producto2.jpg" alt="SKIN1004 – Madagascar Centella Poremizing Clear Toner">
+                </div>
+                <h3>SKIN1004 – Madagascar Centella Poremizing Clear Toner</h3>
+                <p><span class="category-highlight">TÓNICO</span></p>
+                <p><b>Descripción:</b> Tónico ligero que minimiza poros, refresca y equilibra la piel.</p>
+                <p><b>Uso:</b> Aplicar después del limpiador. 1–2 veces al día.</p>
+                <div class="product-price">S/ 95.90</div>
+                <div class="product-actions">
+                    <a href="#" class="btn btn-primary">Añadir al Carrito</a>
+                    <a href="#" class="icon-btn">
+                        <i class="far fa-heart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 3 - AMPOLLA -->
+            <div class="product" data-product="3" id="ampolla">
+                <div class="product-img-container">
+                    <img src="img/producto3.jpg" alt="SKIN1004 – Madagascar Centella Poremizing Fresh Ampoule">
+                </div>
+                <h3>SKIN1004 – Madagascar Centella Poremizing Fresh Ampoule</h3>
+                <p><span class="category-highlight">AMPOLLA</span></p>
+                <p><b>Descripción:</b> Ampolla ligera que reduce poros, controla sebo y calma la piel.</p>
+                <p><b>Uso:</b> Aplicar 3–5 gotas después del tónico.</p>
+                <div class="product-price">S/ 110.90</div>
+                <div class="product-actions">
+                    <a href="#" class="btn btn-primary">Añadir al Carrito</a>
+                    <a href="#" class="icon-btn">
+                        <i class="far fa-heart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 4 - CREMA & GEL -->
+            <div class="product" data-product="4" id="crema-gel">
+                <div class="product-badge">Oferta</div>
+                <div class="product-img-container">
+                    <img src="img/producto4.jpg" alt="SKIN1004 – Poremizing Light Gel Cream">
+                </div>
+                <h3>SKIN1004 – Poremizing Light Gel Cream</h3>
+                <p><span class="category-highlight">CREMA & GEL</span></p>
+                <p><b>Descripción:</b> Gel-crema hidratante ligera que calma la piel y reduce la apariencia de poros.</p>
+                <p><b>Uso:</b> Aplicar después de la ampolla. Usar protector solar de día.</p>
+                <div class="product-price">
+                    <span style="text-decoration: line-through; color: var(--gray-color); margin-right: 10px;">S/ 125.90</span>
+                    <span>S/ 99.90</span>
+                </div>
+                <div class="product-actions">
+                    <a href="#" class="btn btn-primary">Añadir al Carrito</a>
+                    <a href="#" class="icon-btn">
+                        <i class="far fa-heart"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 5 (TU NUEVO PACK COMPLETO) - PACK ESPECIAL -->
+            <div class="product" data-product="5" id="pack-completo">
+                <div class="product-badge">Pack Especial</div>
+                <div class="product-img-container">
+                    <img src="img/producto5.jpg" alt="Pack SKIN1004 Centella Poremizing – Rutina Completa">
+                </div>
+                <h3>Pack SKIN1004 Centella Poremizing – Rutina Completa</h3>
+                <p><b>Descripción:</b> Este pack reúne los cuatro productos de la línea Poremizing de SKIN1004, formulados con Centella Asiática de Madagascar para mejorar la textura de la piel y reducir poros.</p>
+                <p>Incluye limpiador, tónico, ampolla y gel-crema, ideales para piel mixta o grasa que busca frescura, suavidad y acabado sin brillo.</p>
+                <div class="product-price">
+                    <span style="text-decoration: line-through; color: var(--gray-color); margin-right: 10px;">S/ 395.90</span>
+                    <span>S/ 329.90</span>
+                </div>
+                <div class="product-actions">
+                    <a href="#" class="btn btn-primary">Añadir al Carrito</a>
+                    <a href="#" class="icon-btn">
+                        <i class="far fa-heart"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="#" class="btn btn-outline">Ver Todos los Productos</a>
+        </div>
+    </section>
+
+    <!-- MODAL DE VISTA DE PRODUCTO -->
+    <div class="product-modal" id="productModal">
+        <div class="close-modal" id="closeModal">&times;</div>
+        <div class="modal-content">
+            <div class="product-detail">
+                <div class="product-detail-image">
+                    <img id="modalImage" src="" alt="Producto">
+                </div>
+                <div class="product-detail-info">
+                    <div class="product-detail-badge" id="modalBadge">Más Vendido</div>
+                    <h2 class="product-detail-title" id="modalTitle">SKIN1004 – Madagascar Centella Poremizing Deep Cleansing Foam</h2>
+                    <div class="product-detail-price">
+                        <del id="modalOldPrice">S/ 125.90</del>
+                        <span id="modalPrice">S/ 89.90</span>
+                    </div>
+                    <p class="product-detail-description" id="modalDescription">Limpiador en espuma que limpia profundamente los poros, controla la grasa y deja la piel suave.</p>
+                    
+                    <div class="product-detail-features">
+                        <h4>Características:</h4>
+                        <ul id="modalFeatures">
+                            <li>Formulado con Centella Asiática de Madagascar</li>
+                            <li>Limpia profundamente sin resecar</li>
+                            <li>Controla el exceso de grasa</li>
+                            <li>Minimiza la apariencia de poros</li>
+                            <li>Textura espumosa suave y cremosa</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="product-detail-features">
+                        <h4>Modo de Uso:</h4>
+                        <p id="modalUsage">Aplicar mañana y noche sobre rostro húmedo. Ideal para piel mixta o grasa.</p>
+                    </div>
+                    
+                    <div class="product-detail-actions">
+                        <div class="quantity-selector">
+                            <button class="quantity-btn minus">-</button>
+                            <input type="text" class="quantity-input" value="1" readonly>
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+                        <button class="btn btn-primary" style="flex-grow: 1;">
+                            <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                        <button class="btn btn-outline">
+                            <i class="far fa-heart"></i> Agregar a Favoritos
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN PROMOCIONAL -->
+    <section class="promo-section">
+        <div class="promo-content">
+            <h2 class="promo-title">¡Oferta Especial por Tiempo Limitado!</h2>
+            <p class="promo-text">Lleva el Pack Completo SKIN1004 Centella Poremizing con 20% de descuento. Incluye los 4 productos esenciales para una rutina completa de skincare coreano.</p>
+            <!-- BOTÓN MODIFICADO: AHORA ABRE EL PACK COMPLETO -->
+            <button id="packCompletoBtn" class="btn btn-primary" style="background-color: var(--white); color: var(--primary-color);">Comprar Pack Completo</button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CARACTERÍSTICAS -->
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Por qué Elegir Korean Skin?</h2>
+                <p>Somos tu puerta de entrada al auténtico skincare coreano en Perú</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="feature-title">Productos 100% Originales</h3>
+                    <p class="feature-text">Importamos directamente desde Corea para garantizar autenticidad y máxima eficacia.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="feature-title">Envíos a Todo Perú</h3>
+                    <p class="feature-text">Entregamos en 3-7 días hábiles. Envío gratis en compras mayores a S/ 200.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="feature-title">Asesoría Personalizada</h3>
+                    <p class="feature-text">Te ayudamos a encontrar los productos ideales para tu tipo de piel.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title">Compromiso con la Piel</h3>
+                    <p class="feature-text">Seleccionamos solo productos con ingredientes seguros y resultados comprobados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBSCRIBIR -->
+    <section class="newsletter">
+        <div class="newsletter-container">
+            <h2 class="newsletter-title">Únete a la Comunidad K-Skin</h2>
+            <p class="newsletter-text">Suscríbete para recibir novedades, descuentos exclusivos y consejos de skincare coreano directamente en tu email.</p>
+            <form class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="Tu correo electrónico" required>
+                <button type="submit" class="btn btn-primary">Suscribirme</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Korean Skin</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 20px;">Tu destino para skincare coreano auténtico en Perú. Transformamos rutinas de belleza con los mejores productos de Corea.</p>
+                <div class="social">
+                    <!-- ENLACES A REDES SOCIALES EN EL FOOTER -->
+                    <a href="https://www.instagram.com/koreanskin.pe" target="_blank" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@koreanskin.pe" target="_blank" title="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col" id="categorias">
+                <h3>Categorías</h3>
+                <ul class="footer-links">
+                    <!-- CATEGORÍAS QUE LLEVAN A LOS PRODUCTOS ESPECÍFICOS -->
+                    <li><a href="#limpiador" class="category-link">Limpiadores <span class="category-highlight">1 producto</span></a></li>
+                    <li><a href="#tonico" class="category-link">Tónicos <span class="category-highlight">1 producto</span></a></li>
+                    <li><a href="#ampolla" class="category-link">Ampollas <span class="category-highlight">1 producto</span></a></li>
+                    <li><a href="#crema-gel" class="category-link">Crema & Gel <span class="category-highlight">1 producto</span></a></li>
+                    <li><a href="#pack-completo" class="category-link">Pack Especial <span class="category-highlight">1 producto</span></a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html#inicio">Inicio</a></li>
+                    <li><a href="index.html#productos">Tienda</a></li>
+                    <li><a href="index.html#categorias">Categorías</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Av. Javier Prado 1234, Lima, Perú</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+51 999 888 777</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>hola@koreanskin.pe</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Lun-Vie: 9am - 7pm<br>Sáb: 10am - 4pm</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2025 Korean Skin - Care in Peru. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE CON TU NÚMERO -->
+    <a href="https://wa.me/51946831804?text=Hola%20Korean%20Skin,%20quiero%20más%20información%20sobre%20los%20productos%20SKIN1004" 
+       class="whatsapp-float" target="_blank" title="Escríbenos por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Datos de los productos
+        const products = {
+            1: {
+                title: "SKIN1004 – Madagascar Centella Poremizing Deep Cleansing Foam",
+                image: "img/producto1.jpg",
+                badge: "Más Vendido",
+                price: "S/ 89.90",
+                oldPrice: "",
+                description: "Limpiador en espuma que limpia profundamente los poros, controla la grasa y deja la piel suave.",
+                usage: "Aplicar mañana y noche sobre rostro húmedo. Ideal para piel mixta o grasa.",
+                features: [
+                    "Formulado con Centella Asiática de Madagascar",
+                    "Limpia profundamente sin resecar",
+                    "Controla el exceso de grasa",
+                    "Minimiza la apariencia de poros",
+                    "Textura espumosa suave y cremosa",
+                    "pH balanceado para respetar la barrera cutánea",
+                    "Apto para todo tipo de piel, especialmente mixta/grasa"
+                ]
+            },
+            2: {
+                title: "SKIN1004 – Madagascar Centella Poremizing Clear Toner",
+                image: "img/producto2.jpg",
+                badge: "Nuevo",
+                price: "S/ 95.90",
+                oldPrice: "",
+                description: "Tónico ligero que minimiza poros, refresca y equilibra la piel.",
+                usage: "Aplicar después del limpiador. 1–2 veces al día.",
+                features: [
+                    "Con extracto de Centella Asiática de Madagascar",
+                    "Textura ligera de rápida absorción",
+                    "Equilibra el pH de la piel",
+                    "Minimiza la apariencia de poros dilatados",
+                    "Refresca e hidrata sin sensación pegajosa",
+                    "Prepara la piel para los siguientes pasos de la rutina",
+                    "Ideal para pieles sensibles"
+                ]
+            },
+            3: {
+                title: "SKIN1004 – Madagascar Centella Poremizing Fresh Ampoule",
+                image: "img/producto3.jpg",
+                badge: "",
+                price: "S/ 110.90",
+                oldPrice: "",
+                description: "Ampolla ligera que reduce poros, controla sebo y calma la piel.",
+                usage: "Aplicar 3–5 gotas después del tónico.",
+                features: [
+                    "Alta concentración de Centella Asiática",
+                    "Textura acuosa de rápida absorción",
+                    "Controla la producción de sebo",
+                    "Reduce visiblemente el tamaño de los poros",
+                    "Calma irritaciones y rojeces",
+                    "Proporciona hidratación sin sensación grasa",
+                    "Fortalece la barrera cutánea"
+                ]
+            },
+            4: {
+                title: "SKIN1004 – Poremizing Light Gel Cream",
+                image: "img/producto4.jpg",
+                badge: "Oferta",
+                price: "S/ 99.90",
+                oldPrice: "S/ 125.90",
+                description: "Gel-crema hidratante ligera que calma la piel y reduce la apariencia de poros.",
+                usage: "Aplicar después de la ampolla. Usar protector solar de día.",
+                features: [
+                    "Textura gel-crema ultraligera",
+                    "Se absorbe rápidamente sin dejar residuos",
+                    "Proporciona hidratación sin sensación grasa",
+                    "Controla el brillo durante todo el día",
+                    "Calma y refresca la piel",
+                    "Ideal para uso diurno y nocturno",
+                    "Apto para piel sensible"
+                ]
+            },
+            5: {
+                title: "Pack SKIN1004 Centella Poremizing – Rutina Completa",
+                image: "img/producto5.jpg",
+                badge: "Pack Especial",
+                price: "S/ 329.90",
+                oldPrice: "S/ 395.90",
+                description: "Este pack reúne los cuatro productos de la línea Poremizing de SKIN1004, formulados con Centella Asiática de Madagascar para mejorar la textura de la piel y reducir poros.",
+                usage: "Incluye limpiador, tónico, ampolla y gel-crema, ideales para piel mixta o grasa que busca frescura, suavidad y acabado sin brillo.",
+                features: [
+                    "Rutina completa de 4 pasos",
+                    "Ahorro del 20% respecto a comprar productos individualmente",
+                    "Productos formulados para trabajar en sinergia",
+                    "Resultados visibles en 2-4 semanas",
+                    "Incluye guía de uso paso a paso",
+                    "Embalaje especial de regalo",
+                    "Ideal para iniciarse en el skincare coreano"
+                ]
+            }
+        };
+
+        // Elementos del DOM
+        const productModal = document.getElementById('productModal');
+        const closeModal = document.getElementById('closeModal');
+        const modalImage = document.getElementById('modalImage');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalBadge = document.getElementById('modalBadge');
+        const modalPrice = document.getElementById('modalPrice');
+        const modalOldPrice = document.getElementById('modalOldPrice');
+        const modalDescription = document.getElementById('modalDescription');
+        const modalUsage = document.getElementById('modalUsage');
+        const modalFeatures = document.getElementById('modalFeatures');
+        const productCards = document.querySelectorAll('.product');
+        const minusBtn = document.querySelector('.quantity-btn.minus');
+        const plusBtn = document.querySelector('.quantity-btn.plus');
+        const quantityInput = document.querySelector('.quantity-input');
+        const packCompletoBtn = document.getElementById('packCompletoBtn');
+
+        // Función para abrir el modal con los datos del producto
+        function openProductModal(productId) {
+            const product = products[productId];
+            
+            // Actualizar los datos en el modal
+            modalImage.src = product.image;
+            modalTitle.textContent = product.title;
+            modalPrice.textContent = product.price;
+            modalDescription.textContent = product.description;
+            modalUsage.textContent = product.usage;
+            
+            // Mostrar u ocultar badge
+            if (product.badge) {
+                modalBadge.textContent = product.badge;
+                modalBadge.style.display = 'inline-block';
+            } else {
+                modalBadge.style.display = 'none';
+            }
+            
+            // Mostrar u ocultar precio anterior
+            if (product.oldPrice) {
+                modalOldPrice.textContent = product.oldPrice;
+                modalOldPrice.style.display = 'inline';
+            } else {
+                modalOldPrice.style.display = 'none';
+            }
+            
+            // Actualizar características
+            modalFeatures.innerHTML = '';
+            product.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                modalFeatures.appendChild(li);
+            });
+            
+            // Mostrar el modal
+            productModal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Función para cerrar el modal
+        function closeProductModal() {
+            productModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Event listeners para los productos
+        productCards.forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (!e.target.closest('.btn') && !e.target.closest('.icon-btn')) {
+                    const productId = this.getAttribute('data-product');
+                    openProductModal(productId);
+                }
+            });
+        });
+
+        // Event listener para el botón "Comprar Pack Completo"
+        packCompletoBtn.addEventListener('click', function() {
+            openProductModal(5); // Abre el producto 5 (Pack Completo)
+        });
+
+        // Event listener para cerrar el modal
+        closeModal.addEventListener('click', closeProductModal);
+
+        // Cerrar modal al hacer clic fuera del contenido
+        productModal.addEventListener('click', function(e) {
+            if (e.target === productModal) {
+                closeProductModal();
+            }
+        });
+
+        // Cerrar modal con tecla Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeProductModal();
+            }
+        });
+
+        // Control de cantidad
+        minusBtn.addEventListener('click', function() {
+            let currentValue = parseInt(quantityInput.value);
+            if (currentValue > 1) {
+                quantityInput.value = currentValue - 1;
+            }
+        });
+
+        plusBtn.addEventListener('click', function() {
+            let currentValue = parseInt(quantityInput.value);
+            quantityInput.value = currentValue + 1;
+        });
+
+        // Inicializar cantidad
+        quantityInput.value = 1;
+
+        // Smooth scroll para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if(this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    
+                    // Si es un enlace de categoría, hacer scroll suave
+                    if(targetId.includes('#') && !targetId.includes('#productos')) {
+                        const targetElement = document.querySelector(targetId);
+                        if(targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

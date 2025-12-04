@@ -1,0 +1,240 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #e9aacd;
+    text-align: center;
+    padding: 8px;
+    font-size: 13px;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    border-bottom: 1px solid #f2f2f2;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-left a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #444;
+    transition: .3s;
+}
+
+.nav-left a:hover {
+    color: #d96bb4;
+}
+
+.nav-logo img {
+    height: 130px;
+    transition: .3s;
+}
+
+.nav-logo img:hover {
+    transform: scale(1.05);
+}
+
+.icon {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* BANNER */
+.banner {
+    width: 100%;
+    height: 500px;
+    background: url('img/banner.jpg') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 210, 230, 0.15);
+}
+
+.banner-text {
+    text-align: center;
+    color: #fff;
+    z-index: 5;
+}
+
+.banner-text h1 {
+    font-size: 48px;
+    font-family: 'Playfair Display', serif;
+}
+
+.banner-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.banner-text button {
+    background: #d96bb4;
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.banner-text button:hover {
+    transform: scale(1.05);
+}
+
+/* PRODUCTOS */
+.products {
+    padding: 70px 40px;
+}
+
+.title {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    color: #d96bb4;
+    font-size: 36px;
+}
+
+.grid {
+    margin-top: 50px;
+    display: grid;
+    gap: 35px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* CARDS */
+.card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.1);
+    text-align: center;
+    padding: 22px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin: 15px 0 8px;
+    font-size: 19px;
+    color: #d96bb4;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.btn {
+    margin-top: 10px;
+    display: inline-block;
+    padding: 10px 22px;
+    background: #d96bb4;
+    color: #fff;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: .3s;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background: #b94d99;
+}
+
+/* FOOTER */
+footer {
+    background: #8e2fb3;
+    color: #fff;
+    padding: 50px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 40px;
+}
+
+.footer-box h4, .footer-box h3 {
+    margin-bottom: 10px;
+}
+
+.footer-box a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    margin: 6px 0;
+}
+
+.footer-box a:hover {
+    text-decoration: underline;
+}
+
+.social img {
+    width: 32px;
+    margin-right: 12px;
+    filter: brightness(0) invert(1);
+    cursor: pointer;
+}
+
+.copy {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    width: 70px;
+    height: 70px;
+    bottom: 30px;
+    right: 30px;
+    z-index: 999;
+}
+
+.whatsapp img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    transition: .3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+}
+
+.whatsapp img:hover {
+    transform: scale(1.15);
+}

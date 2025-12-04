@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Korean Skin | Skincare Coreano Original</title>
+
+    <!-- Tipografías modernas -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Íconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary-color: #b44cb8;
+            --primary-dark: #9333ea;
+            --secondary-color: #e6b3c2;
+            --accent-color: #f472b6;
+            --light-color: #faf5ff;
+            --dark-color: #333333;
+            --gray-color: #666666;
+            --light-gray: #f3f4f6;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.15);
+            --border-radius: 12px;
+            --border-radius-lg: 20px;
+            --gradient-primary: linear-gradient(135deg, #b44cb8 0%, #f472b6 100%);
+            --gradient-secondary: linear-gradient(135deg, #e6b3c2 0%, #f8d7e3 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--white);
+            color: var(--dark-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn-primary::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: 0.5s;
+        }
+
+        .btn-primary:hover::after {
+            left: 100%;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* BARRA SUPERIOR */
+        .topbar {
+            width: 100%;
+            background: var(--secondary-color);
+            color: var(--white);
+            padding: 10px 0;
+            font-size: 0.85rem;
+            text-align: center;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        /* HEADER Y NAVEGACIÓN */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: var(--white);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 40px;
+            position: relative;
+            min-height: 140px;
+        }
+
+        /* MENU IZQUIERDO */
+        .nav-left {
+            flex: 1;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .menu {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 1px;
+            position: relative;
+            padding: 5px 0;
+            text-transform: uppercase;
+        }
+
+        .navbar a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-color);
+            bottom: 0;
+            left: 0;
+            transition: var(--transition);
+        }
+
+        .navbar a:hover::after {
+            width: 100%;
+        }
+
+        .navbar a.active {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .navbar a.active::after {
+            width: 100%;
+        }
+
+        /* LOGO CENTRADO */
+        .nav-center {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .navbar .logo {
+            height: 200px;
+            width: auto;
+            transition: 0.3s ease;
+            max-width: 400px;
+        }
+
+        .navbar .logo:hover {
+            transform: scale(1.03);
+        }
+
+        /* ICONOS DERECHA */
+        .nav-right {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+            align-items: center;
+        }
+
+        .icon-btn {
+            position: relative;
+            color: var(--dark-color);
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .icon-btn:hover {
+            background-color: var(--light-gray);
+            color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        .social-icon {
+            color: var(--dark-color);
+            font-size: 1.2rem;
+        }
+
+        .social-icon:hover {
+            color: var(--primary-color);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background-color: var(--accent-color);
+            color: var(--white);
+            font-size: 0.7rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        /* BANNER CONTACTO - MÁS PEQUEÑO */
+        .contact-banner {
+            width: 100%;
+            height: 350px; /* REDUCIDO DE 600px */
+            background: url('img/banner.jpg') no-repeat center/cover;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .contact-banner-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contact-banner-content {
+            text-align: center;
+            color: var(--white);
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .contact-banner-title {
+            font-size: 3rem; /* Ajustado por banner más pequeño */
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .contact-banner-text {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            opacity: 0.9;
+        }
+
+        /* SECCIÓN CONTACTO - FORMULARIO MÁS DESTACADO */
+        .contact-section {
+            padding: 80px 40px;
+            background: linear-gradient(135deg, #faf5ff 0%, #fff 50%, #fef7ff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23b44cb8' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.5;
+            z-index: 0;
+        }
+
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-title {
+            text-align: center;
+            font-size: 2.8rem;
+            color: var(--primary-color);
+            margin-bottom: 50px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .contact-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: var(--gradient-primary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .contact-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+
+        /* FORMULARIO DESTACADO */
+        .contact-form-container {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .contact-form {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: var(--border-radius-lg);
+            box-shadow: 0 20px 40px rgba(180, 76, 184, 0.15), 0 10px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(180, 76, 184, 0.1);
+            position: relative;
+            overflow: hidden;
+            transform: translateY(0);
+            transition: var(--transition);
+        }
+
+        .contact-form:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px rgba(180, 76, 184, 0.2), 0 15px 25px rgba(0, 0, 0, 0.07);
+        }
+
+        .contact-form::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-primary);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark-color);
+            font-size: 0.95rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid var(--light-gray);
+            border-radius: var(--border-radius);
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+            background-color: #fdfdfe;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 4px rgba(180, 76, 184, 0.15);
+            background-color: var(--white);
+        }
+
+        .form-group i {
+            position: absolute;
+            right: 20px;
+            top: 45px;
+            color: var(--primary-color);
+            opacity: 0.7;
+        }
+
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+            padding-top: 16px;
+        }
+
+        /* INFORMACIÓN DE CONTACTO */
+        .contact-info-container {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .contact-info {
+            background-color: var(--white);
+            padding: 40px;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-hover);
+            height: 100%;
+            border: 1px solid rgba(180, 76, 184, 0.1);
+        }
+
+        .info-title {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light-gray);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--light-gray);
+            transition: var(--transition);
+        }
+
+        .info-item:hover {
+            transform: translateX(5px);
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .info-content h4 {
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: var(--dark-color);
+        }
+
+        .info-content p {
+            color: var(--gray-color);
+            line-height: 1.6;
+        }
+
+        /* MAPA - ACTUALIZADO CON GOOGLE MAPS */
+        .map-section {
+            padding: 0 40px 100px;
+        }
+
+        .map-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .map-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+        }
+
+        .map-wrapper {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-hover);
+            border: 1px solid rgba(180, 76, 184, 0.1);
+        }
+
+        .google-map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            position: relative;
+            border: none;
+        }
+
+        .google-map {
+            width: 100%;
+            height: 100%;
+            border: none;
+            filter: grayscale(10%) contrast(110%) saturate(90%);
+        }
+
+        .map-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            background: linear-gradient(135deg, rgba(180, 76, 184, 0.03) 0%, rgba(244, 114, 182, 0.03) 100%);
+            z-index: 1;
+        }
+
+        .map-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            padding: 15px 20px;
+            background-color: var(--light-color);
+            border-radius: var(--border-radius);
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .map-address h4 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        .map-address p {
+            color: var(--gray-color);
+            font-size: 0.95rem;
+        }
+
+        .map-directions a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--gradient-primary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .map-directions a:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--primary-color);
+            padding: 60px 40px 30px;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+            text-align: left;
+        }
+
+        .footer-col h3 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background-color: var(--white);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .footer-contact li {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .footer-contact i {
+            margin-right: 10px;
+            color: var(--white);
+            margin-top: 3px;
+        }
+
+        .social {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .social a:hover {
+            background-color: var(--white);
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.9rem;
+        }
+
+        /* WHATSAPP FLOTANTE */
+        .whatsapp-float {
+            position: fixed;
+            width: 70px;
+            height: 70px;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            background-color: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+        }
+
+        .whatsapp-float i {
+            color: white;
+            font-size: 2rem;
+        }
+
+        /* MENSAJE DE CONFIRMACIÓN */
+        .success-message {
+            display: none;
+            background-color: #d4edda;
+            color: #155724;
+            padding: 15px;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+            border: 1px solid #c3e6cb;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* EFECTO DE PARTÍCULAS EN EL BANNER */
+        .banner-particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .banner-particle {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1200px) {
+            .navbar {
+                padding: 20px 30px;
+            }
+            
+            .navbar .logo {
+                height: 180px;
+            }
+            
+            .menu {
+                gap: 25px;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .navbar {
+                padding: 15px 20px;
+                flex-wrap: wrap;
+                min-height: auto;
+            }
+            
+            .nav-left {
+                order: 1;
+                flex: 0 0 100%;
+                justify-content: center;
+                margin-bottom: 15px;
+            }
+            
+            .nav-center {
+                position: static;
+                order: 2;
+                transform: none;
+                flex: 0 0 100%;
+                margin-bottom: 15px;
+            }
+            
+            .nav-right {
+                order: 3;
+                flex: 0 0 100%;
+                justify-content: center;
+            }
+            
+            .navbar .logo {
+                height: 160px;
+            }
+            
+            .menu {
+                justify-content: center;
+                gap: 20px;
+            }
+            
+            .nav-icons {
+                justify-content: center;
+            }
+            
+            .contact-content {
+                flex-direction: column;
+            }
+            
+            .contact-banner {
+                height: 300px;
+            }
+            
+            .map-info {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .contact-banner-title {
+                font-size: 2.5rem;
+            }
+            
+            .contact-title {
+                font-size: 2.2rem;
+            }
+            
+            .navbar .logo {
+                height: 140px;
+            }
+            
+            .menu {
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+            
+            .navbar a {
+                font-size: 14px;
+            }
+            
+            .contact-form, .contact-info {
+                padding: 30px 25px;
+            }
+            
+            .contact-banner {
+                height: 250px;
+            }
+            
+            .google-map-container {
+                height: 350px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .menu {
+                flex-direction: column;
+                gap: 10px;
+                align-items: center;
+            }
+            
+            .navbar {
+                padding: 10px 15px;
+            }
+            
+            .navbar .logo {
+                height: 120px;
+            }
+            
+            .contact-banner {
+                height: 200px;
+            }
+            
+            .contact-banner-title {
+                font-size: 1.8rem;
+            }
+            
+            .contact-section, .map-section {
+                padding: 60px 20px;
+            }
+            
+            .contact-title, .map-title {
+                font-size: 1.8rem;
+            }
+            
+            .nav-icons {
+                gap: 15px;
+            }
+            
+            .icon-btn {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .contact-form, .contact-info {
+                padding: 25px 20px;
+            }
+            
+            .google-map-container {
+                height: 300px;
+            }
+            
+            .map-wrapper {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- TOPBAR -->
+    <div class="topbar">
+        ENVÍOS A TODO PERÚ • SKINCARE 100% ORIGINAL • PAGO SEGURO
+    </div>
+
+    <!-- HEADER Y NAVEGACIÓN -->
+    <header>
+        <nav class="navbar">
+            <!-- MENÚ IZQUIERDO -->
+            <div class="nav-left">
+                <div class="menu">
+                    <a href="index.html">INICIO</a>
+                    <a href="index.html#productos">TIENDA</a>
+                    <a href="index.html#categorias">CATEGORÍAS</a>
+                    <a href="nosotros.html">NOSOTROS</a>
+                    <a href="contacto.html" class="active">CONTACTO</a>
+                </div>
+            </div>
+
+            <!-- LOGO CENTRADO -->
+            <div class="nav-center">
+                <img src="img/logo.png" alt="Korean Skin" class="logo">
+            </div>
+
+            <!-- ICONOS DERECHA -->
+            <div class="nav-right">
+                <div class="nav-icons">
+                    <!-- TIKTOK -->
+                    <a href="https://www.tiktok.com/@koreanskin.pe" target="_blank" class="icon-btn social-icon" title="Síguenos en TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    
+                    <!-- INSTAGRAM -->
+                    <a href="https://www.instagram.com/koreanskin.pe" target="_blank" class="icon-btn social-icon" title="Síguenos en Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    
+                    <!-- USUARIO -->
+                    <a href="#" class="icon-btn" title="Mi cuenta">
+                        <i class="fas fa-user"></i>
+                    </a>
+                    
+                    <!-- CARRITO -->
+                    <a href="#" class="icon-btn" title="Carrito de compras">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- BANNER CONTACTO  -->
+    <div class="contact-banner">
+        <div class="banner-particles" id="particles"></div>
+        <div class="contact-banner-overlay">
+            <div class="contact-banner-content">
+                <h1 class="contact-banner-title">CONTACTO</h1>
+                <p class="contact-banner-text">¿Tienes preguntas sobre nuestros productos? ¡Estamos aquí para ayudarte!</p>
+                <a href="#contact-form" class="btn btn-primary">Escríbenos un Mensaje</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN CONTACTO - FORMULARIO DESTACADO -->
+    <section class="contact-section" id="contact-form">
+        <div class="contact-container">
+            <h2 class="contact-title">Escríbenos un Mensaje</h2>
+            
+            <div class="contact-content">
+                <!-- FORMULARIO DESTACADO -->
+                <div class="contact-form-container">
+                    <div class="success-message" id="successMessage">
+                        <i class="fas fa-check-circle"></i> ¡Gracias por tu mensaje! Te contactaremos pronto.
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nombre Completo *</label>
+                            <input type="text" id="name" class="form-control" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Correo Electrónico *</label>
+                            <input type="email" id="email" class="form-control" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Teléfono</label>
+                            <input type="tel" id="phone" class="form-control">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Asunto *</label>
+                            <select id="subject" class="form-control" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="consulta">Consulta sobre productos</option>
+                                <option value="pedido">Seguimiento de pedido</option>
+                                <option value="devolucion">Devolución o cambio</option>
+                                <option value="asesoria">Asesoría skincare</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                            <i class="fas fa-tag"></i>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Mensaje *</label>
+                            <textarea id="message" class="form-control" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                            <i class="fas fa-comment-alt" style="top: 50px;"></i>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 16px;">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <div class="contact-info-container">
+                    <div class="contact-info">
+                        <h3 class="info-title">Información de Contacto</h3>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Dirección</h4>
+                                <p>Av. Javier Prado 1234<br>San Isidro, Lima, Perú</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Teléfono</h4>
+                                <p>+51 999 888 777<br>Lun-Vie: 9am - 7pm</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Email</h4>
+                                <p>hola@koreanskin.pe<br>ventas@koreanskin.pe</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Horario de Atención</h4>
+                                <p>Lunes a Viernes: 9am - 7pm<br>Sábados: 10am - 4pm<br>Domingos: Cerrado</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Soporte por WhatsApp</h4>
+                                <p>Atendemos consultas por WhatsApp:<br>+51 946 831 804</p>
+                                <a href="https://wa.me/51946831804" target="_blank" class="btn btn-primary" style="margin-top: 10px;">
+                                    <i class="fab fa-whatsapp"></i> Escribir por WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAPA CON GOOGLE MAPS -->
+    <section class="map-section">
+        <div class="map-container">
+            <h2 class="map-title">Nuestra Ubicación</h2>
+            <div class="map-wrapper">
+                <div class="google-map-container">
+                    <!-- Google Maps Embed -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.3412724153516!2d-77.03345762437554!3d-12.096869541183932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c819db6a3a7b%3A0xd7e0e5e2d0e9c0c6!2sAv.%20Javier%20Prado%20Este%2C%20San%20Isidro%2015023!5e0!3m2!1ses!2spe!4v1710784567890!5m2!1ses!2spe" 
+                        class="google-map"
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                    <div class="map-overlay"></div>
+                </div>
+                
+                <div class="map-info">
+                    <div class="map-address">
+                        <h4>Korean Skin - Tienda Principal</h4>
+                        <p>Av. Javier Prado 1234, San Isidro, Lima, Perú</p>
+                    </div>
+                    <div class="map-directions">
+                        <a href="https://www.google.com/maps/dir//Av.+Javier+Prado+1234,+San+Isidro,+Lima,+Perú/@-12.09687,-77.0312827,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x9105c819db6a3a7b:0xd7e0e5e2d0e9c0c6!2m2!1d-77.0312827!2d-12.09687" target="_blank">
+                            <i class="fas fa-directions"></i> Cómo llegar
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Korean Skin</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 20px;">Tu destino para skincare coreano auténtico en Perú. Transformamos rutinas de belleza con los mejores productos de Corea.</p>
+                <div class="social">
+                    <!-- ENLACES A REDES SOCIALES EN EL FOOTER -->
+                    <a href="https://www.instagram.com/koreanskin.pe" target="_blank" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@koreanskin.pe" target="_blank" title="TikTok">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#productos">Tienda</a></li>
+                    <li><a href="index.html#categorias">Categorías</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contacto</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Av. Javier Prado 1234, San Isidro, Lima, Perú</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <span>+51 999 888 777</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>hola@koreanskin.pe</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Lun-Vie: 9am - 7pm<br>Sáb: 10am - 4pm</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Newsletter</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 20px;">Suscríbete para recibir novedades y ofertas especiales.</p>
+                <a href="index.html#contacto" class="btn btn-outline" style="background-color: rgba(255, 255, 255, 0.1); color: var(--white); border-color: var(--white);">Suscribirse</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2025 Korean Skin - Care in Peru. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a href="https://wa.me/51946831804?text=Hola%20Korean%20Skin,%20tengo%20una%20consulta" 
+       class="whatsapp-float" target="_blank" title="Escríbenos por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Manejo del formulario de contacto
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Obtener valores del formulario
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Validación simple
+            if (!name || !email || !subject || !message) {
+                alert('Por favor, completa todos los campos obligatorios.');
+                return;
+            }
+            
+            // Mostrar mensaje de éxito
+            const successMessage = document.getElementById('successMessage');
+            successMessage.style.display = 'block';
+            
+            // Limpiar formulario
+            document.getElementById('contactForm').reset();
+            
+            // Ocultar mensaje después de 5 segundos
+            setTimeout(() => {
+                successMessage.style.display = 'none';
+            }, 5000);
+            
+            // Aquí normalmente enviarías los datos a un servidor
+            console.log('Formulario enviado:', { name, email, subject, message });
+        });
+
+        // Validación en tiempo real
+        const formControls = document.querySelectorAll('.form-control');
+        formControls.forEach(control => {
+            control.addEventListener('blur', function() {
+                if (this.value.trim() === '' && this.hasAttribute('required')) {
+                    this.style.borderColor = '#dc3545';
+                } else {
+                    this.style.borderColor = '';
+                }
+            });
+        });
+        
+        // Smooth scroll para el botón del banner
+        document.querySelector('.contact-banner-content .btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector('#contact-form');
+            window.scrollTo({
+                top: target.offsetTop - 100,
+                behavior: 'smooth'
+            });
+        });
+
+        // Crear partículas para el banner
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 20;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('banner-particle');
+                
+                // Tamaño aleatorio
+                const size = Math.random() * 10 + 5;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Posición aleatoria
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100}%`;
+                
+                // Animación
+                const duration = Math.random() * 20 + 10;
+                const delay = Math.random() * 5;
+                particle.style.animation = `float ${duration}s ease-in-out ${delay}s infinite alternate`;
+                
+                // Añadir al contenedor
+                particlesContainer.appendChild(particle);
+            }
+            
+            // Añadir estilos para la animación
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes float {
+                    0% { transform: translateY(0) translateX(0); }
+                    25% { transform: translateY(-20px) translateX(10px); }
+                    50% { transform: translateY(-10px) translateX(-10px); }
+                    75% { transform: translateY(10px) translateX(15px); }
+                    100% { transform: translateY(0) translateX(-5px); }
+                }
+            `;
+            document.head.appendChild(style);
+        }
+
+        // Inicializar partículas cuando la página cargue
+        window.addEventListener('load', createParticles);
+
+        // Efecto de zoom suave al cargar el mapa
+        window.addEventListener('load', function() {
+            const mapIframe = document.querySelector('.google-map');
+            setTimeout(() => {
+                mapIframe.style.transition = 'all 0.8s ease';
+                mapIframe.style.filter = 'grayscale(0%) contrast(100%) saturate(100%)';
+            }, 500);
+        });
+    </script>
+
+</body>
+</html>
